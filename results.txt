@@ -1,0 +1,5 @@
+KalmanNet Project Results
+========================
+
+Kalman Filter MSE : 0.092179
+KalmanNet MSE     : 3.208188
